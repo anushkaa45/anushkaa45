@@ -134,25 +134,9 @@ Storage Drive gives users a simple workspace to keep their files organized and a
 
 <img width="75%" src="https://streak-stats.demolab.com/?user=anushkaa45&hide_border=true&background=0B0716&ring=F472B6&fire=C084FF&currStreakLabel=F472B6&sideLabels=C084FC&currStreakNum=F5F3FF&sideNums=F5F3FF&dates=A29BBF" alt="GitHub contribution streak" />
 
-**Contribution Activity Graph**
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=anushkaa45&bg_color=0B0716&color=C084FC&line=F472B6&point=FFFFFF&area=true&area_color=F472B6&hide_border=true" alt="Contribution activity graph" />
-
 **Contribution Snake** 🐍
 
 <img width="100%" src="https://raw.githubusercontent.com/anushkaa45/anushkaa45/output/github-snake-dark.svg" alt="Contribution snake animation" />
-
-**Trophies**
-
-<img width="100%" src="https://github-profile-trophy.vercel.app/?username=anushkaa45&theme=onedark&no-frame=true&no-bg=true&margin-w=12&column=7" alt="GitHub trophies" />
-
-</div>
-
-<div align="center"><img src="./assets/divider.svg" width="100%" alt="" /></div>
-
-<img src="./assets/h-dsa.svg" width="100%" alt="Problem Solving and DSA" />
-
-<div align="center">
 
 Strengthening algorithmic thinking and problem-solving skills, one problem at a time.
 
