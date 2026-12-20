@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="96" viewBox="0 0 560 96"><defs><linearGradient id="b" x1="0" x2="1"><stop offset="0" stop-color="#9333ea"/><stop offset="1" stop-color="#f472b6"/></linearGradient>
+<style>.gl{animation:g 2.4s ease-in-out infinite}@keyframes g{0%,100%{stroke-opacity:.15;stroke-width:2}50%{stroke-opacity:.8;stroke-width:6}}.ar{animation:a 1.4s ease-in-out infinite}@keyframes a{0%,100%{transform:translateX(0)}50%{transform:translateX(8px)}}</style></defs>
+<rect class="gl" x="8" y="8" width="544" height="80" rx="40" fill="none" stroke="#f472b6"/>
+<rect x="12" y="12" width="536" height="72" rx="36" fill="url(#b)"/>
+<g transform="translate(60,32)" fill="none" stroke="#fff" stroke-width="3" stroke-linejoin="round"><rect x="0" y="0" width="40" height="30" rx="5"/><path d="M2 3 L20 18 L38 3"/></g>
+<text x="124" y="58" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="28" font-weight="800" fill="#fff">Contact Me · My Portfolio</text>
+<g class="ar" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M492 48 H520 M510 38 L520 48 L510 58"/></g></svg>
